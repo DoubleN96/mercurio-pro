@@ -3,158 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mercurio Pro | Stratoma AI Deep Experience</title>
+    <title>Portal de Gestión de Extranjería | Mercurio Pro</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <style>
-        :root { --accent: #3b82f6; --bg: #030303; }
-        body { font-family: 'Space Grotesk', sans-serif; background-color: var(--bg); color: white; overflow-x: hidden; }
-        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
-        .neo-shadow { box-shadow: 15px 15px 0px var(--accent); border: 3px solid white; }
-        .deep-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
-        .deep-card:hover { transform: translateY(-10px) scale(1.02); box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2); }
-        .gradient-text { background: linear-gradient(to right, #fff, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .progress-bar { height: 4px; background: #111; position: relative; overflow: hidden; }
-        .progress-fill { position: absolute; top: 0; left: 0; height: 100%; background: var(--accent); width: 25%; transition: width 0.8s ease; }
-        .glow-dot { width: 8px; height: 8px; background: #22c55e; border-radius: 50%; box-shadow: 0 0 10px #22c55e; animation: pulse 2s infinite; }
-        @keyframes pulse { 0% { opacity: 0.4; } 50% { opacity: 1; } 100% { opacity: 0.4; } }
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        .legal-serif { font-family: 'Playfair Display', serif; }
+        .navy-bg { background-color: #0f172a; }
+        .navy-text { color: #0f172a; }
+        .border-formal { border: 1px solid #e2e8f0; }
+        .shadow-formal { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03); }
+        .btn-primary { background-color: #1e40af; transition: background 0.2s; }
+        .btn-primary:hover { background-color: #1e3a8a; }
+        .step-pill { background: #eff6ff; color: #1e40af; font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 9999px; }
     </style>
 </head>
-<body class="p-4 md:p-8">
-    <!-- Status Bar -->
-    <div class="fixed top-0 left-0 w-full z-50 glass p-3 flex justify-between items-center px-8 text-[10px] font-bold tracking-[0.2em] uppercase">
-        <div class="flex items-center gap-2"><div class="glow-dot"></div> System Active: Sede Electrónica Bridge</div>
-        <div class="text-blue-500">Stratoma AI Engine v4.2</div>
+<body class="antialiased">
+
+    <!-- Top Institutional Bar -->
+    <div class="navy-bg text-white py-2 text-center text-[11px] font-semibold uppercase tracking-widest">
+        Sistema de Tramitación Telemática Autorizado para Extranjería
     </div>
 
-    <div class="max-w-6xl mx-auto mt-16">
-        <!-- Header Section -->
-        <header class="flex flex-col md:flex-row justify-between items-end gap-6 mb-24">
-            <div class="space-y-4">
-                <div class="text-xs font-black tracking-widest text-blue-500 uppercase">Premium Residency Services</div>
-                <h1 class="text-7xl md:text-9xl font-black leading-[0.8] uppercase tracking-tighter">Mercurio<br><span class="gradient-text">Pro Assistant.</span></h1>
-            </div>
-            <div class="neo-shadow bg-white text-black p-6 font-black text-2xl uppercase tracking-tighter italic">
-                Inicia Expediente
-            </div>
-        </header>
+    <!-- Main Navigation -->
+    <nav class="bg-white border-b border-gray-100 py-6 px-6 md:px-12 flex justify-between items-center shadow-sm">
+        <div class="flex items-center gap-3">
+            <div class="bg-blue-900 text-white p-2 font-black text-xl leading-none">M</div>
+            <div class="font-bold text-xl navy-text tracking-tight uppercase">Mercurio<span class="font-light">Pro</span></div>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium text-gray-500 uppercase tracking-wider">
+            <a href="#" class="hover:text-blue-900 transition-colors">Servicios</a>
+            <a href="#" class="hover:text-blue-900 transition-colors">Tarifas</a>
+            <a href="#" class="hover:text-blue-900 transition-colors">Seguridad</a>
+            <a href="#" class="text-blue-900 font-bold border-b-2 border-blue-900">Iniciar Trámite</a>
+        </div>
+    </nav>
 
-        <!-- Services Grid - Depth Layer -->
-        <section class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-32">
-            <div class="deep-card glass p-8 space-y-4 border-l-4 border-blue-500">
-                <div class="text-4xl">⚡</div>
-                <h3 class="text-xl font-bold uppercase">Renovación Express</h3>
-                <p class="text-sm text-gray-400">Automatizamos la renovación de tu autorización de residencia y trabajo en 24h.</p>
-                <div class="text-xs font-bold text-blue-500">VER REQUISITOS →</div>
-            </div>
-            <div class="deep-card glass p-8 space-y-4 border-l-4 border-white">
-                <div class="text-4xl">🛂</div>
-                <h3 class="text-xl font-bold uppercase">Arraigo Social/Laboral</h3>
-                <p class="text-sm text-gray-400">Gestión integral de expedientes iniciales con revisión de IA para evitar denegaciones.</p>
-                <div class="text-xs font-bold text-blue-500">VER REQUISITOS →</div>
-            </div>
-            <div class="deep-card glass p-8 space-y-4 border-l-4 border-blue-500">
-                <div class="text-4xl">🛡️</div>
-                <h3 class="text-xl font-bold uppercase">Certificado Digital</h3>
-                <p class="text-sm text-gray-400">¿No tienes firma? Te guiamos u obtenemos tu certificado .p12 para operar hoy.</p>
-                <div class="text-xs font-bold text-blue-500">VER REQUISITOS →</div>
-            </div>
-        </section>
-
-        <!-- Onboarding Experience -->
-        <main class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-32">
-            <!-- Left: Progress & Guidance -->
-            <div class="lg:col-span-4 space-y-8">
-                <div class="neo-shadow bg-blue-600 p-8">
-                    <h2 class="text-3xl font-black uppercase mb-2">Paso 01</h2>
-                    <p class="font-bold uppercase text-xs tracking-widest mb-6">Validación de Identidad</p>
-                    <div class="progress-bar mb-4"><div class="progress-fill"></div></div>
-                    <p class="text-sm leading-relaxed">Necesitamos tu NIE o Pasaporte para vincular tu expediente con el sistema Mercurio de la Sede Electrónica.</p>
+    <main class="max-w-6xl mx-auto px-6 py-16 md:py-24">
+        
+        <!-- Hero Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+            <div class="space-y-8">
+                <span class="step-pill">PLATAFORMA PROFESIONAL</span>
+                <h1 class="legal-serif text-5xl md:text-6xl navy-text leading-tight">Gestión Experta de su Residencia en España.</h1>
+                <p class="text-lg text-gray-600 leading-relaxed">Presentamos su expediente ante la Sede Electrónica Mercurio con máxima celeridad y rigor legal. Evite errores técnicos y retrasos administrativos.</p>
+                <div class="flex gap-4">
+                    <button class="btn-primary text-white px-8 py-4 font-bold rounded shadow-lg">Comenzar Presentación</button>
+                    <button class="border border-gray-300 text-gray-600 px-8 py-4 font-bold rounded hover:bg-gray-50">Ver Garantías</button>
                 </div>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-formal border-formal space-y-6">
+                <h3 class="font-bold navy-text border-b pb-4 uppercase text-sm tracking-widest">Estado de los Servicios</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center p-3 bg-green-50 rounded">
+                        <span class="text-sm font-semibold text-green-800">Sede Mercurio</span>
+                        <span class="text-[10px] bg-green-200 text-green-900 px-2 py-1 rounded font-bold uppercase">Operativo</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 bg-blue-50 rounded">
+                        <span class="text-sm font-semibold text-blue-800">Firma Electrónica (Autofirma)</span>
+                        <span class="text-[10px] bg-blue-200 text-blue-900 px-2 py-1 rounded font-bold uppercase">Sincronizado</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                        <span class="text-sm font-semibold text-gray-800">Pasarela de Pago (Stripe)</span>
+                        <span class="text-[10px] bg-gray-200 text-gray-900 px-2 py-1 rounded font-bold uppercase">Certificado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Form Section -->
+        <div class="bg-white rounded-2xl shadow-2xl border-formal overflow-hidden mb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
                 
-                <div class="glass p-6 space-y-4">
-                    <h4 class="font-bold text-xs uppercase tracking-widest text-gray-500">Documentos Listos</h4>
-                    <div class="flex items-center gap-3 text-sm font-bold opacity-30"><span class="text-green-500">✔</span> Pasaporte Escaneado</div>
-                    <div class="flex items-center gap-3 text-sm font-bold opacity-30"><span class="text-green-500">✔</span> Certificado Digital (.p12)</div>
-                    <div class="flex items-center gap-3 text-sm font-bold opacity-30"><span class="text-green-500">✔</span> Tasa 790 pagada</div>
+                <!-- Left: Sidebar Info -->
+                <div class="lg:col-span-4 navy-bg p-12 text-white space-y-12">
+                    <div>
+                        <h4 class="legal-serif text-3xl mb-4">Garantía de Tramitación</h4>
+                        <p class="text-blue-100/70 text-sm leading-relaxed">Su información es procesada bajo protocolos de cifrado de nivel bancario. Una vez presentado el expediente, recibirá el justificante oficial del Ministerio.</p>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 bg-blue-500/20 rounded flex items-center justify-center font-bold">1</div>
+                            <div class="text-sm"><strong>Datos</strong><br><span class="opacity-50">Validación de identidad</span></div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 bg-blue-500/20 rounded flex items-center justify-center font-bold">2</div>
+                            <div class="text-sm"><strong>Archivos</strong><br><span class="opacity-50">Carga de documentación</span></div>
+                        </div>
+                        <div class="flex gap-4 border-2 border-blue-500 p-4 rounded bg-blue-500/10">
+                            <div class="w-10 h-10 bg-blue-500 rounded flex items-center justify-center font-bold">3</div>
+                            <div class="text-sm"><strong>Firma</strong><br><span class="font-bold text-blue-400 italic">Certificado Digital .p12</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Actual Form -->
+                <div class="lg:col-span-8 p-12 space-y-10">
+                    <h2 class="text-2xl font-bold navy-text">Expediente de Extranjería</h2>
+                    
+                    <form class="space-y-8">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="space-y-1">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Nombre y Apellidos</label>
+                                <input type="text" class="w-full border-b border-gray-200 py-3 focus:border-blue-900 outline-none font-medium" placeholder="Escriba su nombre completo">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wider">NIE / Pasaporte</label>
+                                <input type="text" class="w-full border-b border-gray-200 py-3 focus:border-blue-900 outline-none font-medium" placeholder="Documento de identidad">
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 p-8 rounded-lg border border-slate-100 space-y-6">
+                            <div class="flex items-center gap-3">
+                                <div class="text-2xl">🔐</div>
+                                <h4 class="font-bold navy-text uppercase text-xs tracking-widest">Carga de Firma Digital</h4>
+                            </div>
+                            <p class="text-xs text-gray-500 font-medium">Cargue el archivo de su certificado (.p12 o .pfx). Este es indispensable para que el sistema realice la presentación telemática oficial.</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
+                                <div class="space-y-2">
+                                    <input type="file" class="text-xs file:bg-blue-900 file:text-white file:border-0 file:px-4 file:py-2 file:rounded file:font-bold cursor-pointer">
+                                </div>
+                                <div class="space-y-1">
+                                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Contraseña del Certificado</label>
+                                    <input type="password" class="w-full border-b border-gray-200 py-2 focus:border-blue-900 outline-none bg-transparent" placeholder="••••••••">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row justify-between items-center gap-6 pt-6 border-t">
+                            <div class="text-center md:text-left">
+                                <span class="text-[10px] font-bold text-gray-400 uppercase tracking-[0.2em]">Tasas y Honorarios de Gestión</span>
+                                <div class="text-3xl font-black navy-text">499,00 € <span class="text-xs font-normal text-gray-400">IVA incl.</span></div>
+                            </div>
+                            <button class="w-full md:w-auto btn-primary text-white px-12 py-5 font-bold rounded uppercase tracking-widest text-sm shadow-xl">
+                                Finalizar y Pagar
+                            </button>
+                        </div>
+                    </form>
                 </div>
             </div>
+        </div>
 
-            <!-- Right: Interactive Form -->
-            <div class="lg:col-span-8 bg-white text-black p-12 neo-shadow">
-                <form class="space-y-8">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <div class="space-y-2">
-                            <label class="text-[10px] font-black uppercase tracking-widest">Nombre Completo</label>
-                            <input type="text" class="w-full border-b-2 border-black p-2 focus:outline-none focus:border-blue-500 font-bold" placeholder="JUAN PEREZ">
-                        </div>
-                        <div class="space-y-2">
-                            <label class="text-[10px] font-black uppercase tracking-widest">NIE / DNI / PASAPORTE</label>
-                            <input type="text" class="w-full border-b-2 border-black p-2 focus:outline-none focus:border-blue-500 font-bold" placeholder="X1234567Z">
-                        </div>
-                    </div>
-
-                    <div class="space-y-4">
-                        <label class="text-[10px] font-black uppercase tracking-widest">Carga de Certificado Digital (Firma Electrónica)</label>
-                        <div class="border-4 border-dashed border-gray-200 p-12 text-center hover:bg-gray-50 transition-colors group">
-                            <input type="file" class="hidden" id="p12">
-                            <label for="p12" class="cursor-pointer">
-                                <span class="text-5xl group-hover:scale-110 transition-transform inline-block mb-4">🔑</span>
-                                <p class="font-black text-xl uppercase italic">Arrastra tu .p12 aquí</p>
-                                <p class="text-xs text-gray-400 mt-2 font-bold">TU FIRMA ES CIFRADA AL INSTANTE CON AES-256</p>
-                            </label>
-                        </div>
-                        <input type="password" class="w-full border-b-2 border-black p-4 focus:outline-none focus:border-blue-500 font-bold bg-gray-50" placeholder="CONTRASEÑA DEL CERTIFICADO">
-                    </div>
-
-                    <div class="bg-black text-white p-8 flex justify-between items-center">
-                        <div>
-                            <div class="text-[10px] font-bold uppercase tracking-[0.3em] text-blue-500">Total Servicio Pro</div>
-                            <div class="text-4xl font-black tracking-tighter">499.00€</div>
-                        </div>
-                        <button class="bg-blue-600 p-4 px-8 font-black uppercase tracking-widest hover:bg-white hover:text-black transition-all">
-                            Pagar y Enviar →
-                        </button>
-                    </div>
-                </form>
-            </div>
-        </main>
-
-        <!-- Trust Section -->
-        <section class="mb-32">
-            <div class="flex flex-wrap gap-12 justify-center opacity-30 grayscale hover:grayscale-0 transition-all duration-700">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Logo_del_Ministerio_de_Pol%C3%ADtica_Territorial_y_Funci%C3%B3n_P%C3%BAblica.svg/1200px-Logo_del_Ministerio_de_Pol%C3%ADtica_Territorial_y_Funci%C3%B3n_P%C3%BAblica.svg.png" class="h-12" alt="Ministerio">
-                <div class="text-2xl font-black">STRIPE SECURE</div>
-                <div class="text-2xl font-black">AES-256 BITS</div>
-                <div class="text-2xl font-black">GPDR COMPLIANT</div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="border-t border-gray-900 pt-12 pb-24 flex flex-col md:flex-row justify-between gap-8">
+        <!-- Trust & Compliance -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 py-16 text-center">
             <div class="space-y-4">
-                <div class="text-2xl font-black uppercase">Stratoma<span class="text-blue-500">AI</span></div>
-                <p class="text-xs text-gray-600 max-w-xs font-medium uppercase leading-relaxed tracking-widest">El primer sistema autónomo de gestión de extranjería basado en agentes de inteligencia artificial.</p>
+                <div class="text-blue-900 text-3xl font-bold">256-bit</div>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-400">Cifrado de Seguridad</p>
             </div>
-            <div class="flex gap-12">
-                <div class="space-y-4">
-                    <h5 class="text-[10px] font-black uppercase tracking-widest text-white">Legal</h5>
-                    <ul class="text-[10px] text-gray-600 font-bold uppercase space-y-2">
-                        <li>Privacidad</li>
-                        <li>Términos</li>
-                        <li>Cookies</li>
+            <div class="space-y-4">
+                <div class="text-blue-900 text-3xl font-bold">GDPR</div>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-400">Privacidad Protegida</p>
+            </div>
+            <div class="space-y-4">
+                <div class="text-blue-900 text-3xl font-bold">24/7h</div>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-400">Soporte Telemático</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="bg-white border-t border-gray-100 py-16 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-12">
+            <div class="space-y-6">
+                <div class="font-bold text-xl navy-text tracking-tight uppercase">Mercurio<span class="font-light">Pro</span></div>
+                <p class="text-xs text-gray-400 max-w-xs leading-loose font-medium uppercase tracking-widest">Servicio profesional de gestión de expedientes de extranjería. No somos un organismo gubernamental. Operamos como representantes autorizados.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+                <div class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                    <h5 class="navy-text">Trámites</h5>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="#">Renovaciones</a></li>
+                        <li><a href="#">Arraigos</a></li>
+                        <li><a href="#">Residencias</a></li>
                     </ul>
                 </div>
-                <div class="space-y-4">
-                    <h5 class="text-[10px] font-black uppercase tracking-widest text-white">Soporte</h5>
-                    <ul class="text-[10px] text-gray-600 font-bold uppercase space-y-2">
-                        <li>WhatsApp</li>
-                        <li>Email</li>
-                        <li>Discord</li>
+                <div class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                    <h5 class="navy-text">Legal</h5>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4 text-xs font-bold uppercase tracking-widest">
+                    <h5 class="navy-text">Empresa</h5>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Stratoma AI</a></li>
                     </ul>
                 </div>
             </div>
-        </footer>
-    </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-16 pt-8 border-t border-gray-50 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-bold text-gray-300 uppercase tracking-[0.3em]">
+            <span>© 2026 MERCURIO PRO BY STRATOMA AI. TODOS LOS DERECHOS RESERVADOS.</span>
+            <div class="flex gap-4">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Stripe_Logo%2C_revised_2016.svg" class="h-4 opacity-30" alt="Stripe">
+            </div>
+        </div>
+    </footer>
+
 </body>
 </html>
